@@ -170,3 +170,137 @@ button {
     border-radius: 8px;
     font-weight: bold;
 }
+
+.tablero {
+    display: flex;
+    gap: 15px;
+}
+
+.columna {
+    flex: 1;
+    padding: 10px;
+    border-radius: 15px;
+    min-height: 350px;
+}
+
+.columna h3 {
+    margin-top: 5px;
+}
+
+.azul-claro {
+    background-color: #e1e2f7;
+}
+
+.verde-claro {
+    background-color: #dcefec;
+}
+
+.verde-mas-claro {
+    background-color: #e0f1e3;
+}
+
+.contador {
+    background-color: white;
+    font-size: 13px;
+    padding: 2px 8px;
+    border-radius: 50%;
+    float: right;
+}
+
+.punto {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.azul {
+    background-color: #3b5bdb;
+}
+
+.verde {
+    background-color: #2f9e7e;
+}
+
+.naranja {
+    background-color: orange;
+}
+
+.morado {
+    background-color: #6d3fe0;
+}
+
+.rojo {
+    background-color: #e5486a;
+}
+
+.check {
+    background-color: #2f9e7e;
+    color: white;
+    font-size: 12px;
+    padding: 1px 4px;
+    border-radius: 50%;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    display: inline;
+    margin-left: 5px;
+}
+
+.tarjeta small {
+    display: block;
+    color: gray;
+    margin: 8px 0 0 25px;
+    display: inline-block;
+}
+
+.circulo {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 2px solid #bbb;
+    border-radius: 50%;
+}
+
+.hecha {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.etiqueta {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 8px;
+}
+
+.diseno {
+    background-color: #dbe2fd;
+    color: #3b5bdb;
+}
+
+.frontend {
+    background-color: #e5dcfc;
+    color: #6d3fe0;
+}
+
+.docs {
+    background-color: #d7f0e3;
+    color: #2f9e7e;
+}
+
+.backend {
+    background-color: #fbe9c9;
+    color: #c07a1f;
+}
+
+.bug {
+    background-color: #fbd3dc;
+    color: #e5486a;
+}
