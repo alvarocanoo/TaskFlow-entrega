@@ -304,3 +304,54 @@ button {
     background-color: #fbd3dc;
     color: #e5486a;
 }
+
+.derecha {
+    width: 230px;
+}
+
+.caja {
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.caja h3 {
+    margin-top: 0;
+}
+
+.anillo {
+    width: 100px;
+    height: 100px;
+    border: 12px solid #ddd;
+    border-top-color: #2f9e7e;
+    border-right-color: #2f9e7e;
+    border-radius: 50%;
+    margin: 0 auto;
+    line-height: 100px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.centro {
+    text-align: center;
+}
+
+.numero {
+    float: right;
+}
+
+.animo {
+    background-color: #d9d0fa;
+    text-align: center;
+}
+
+.trofeo {
+    font-size: 40px;
+    margin: 0;
+}
+
+.animo h2 {
+    margin: 5px 0;
+}
