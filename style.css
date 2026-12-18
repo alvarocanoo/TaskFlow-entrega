@@ -102,3 +102,71 @@ body {
 .izquierda {
     flex: 1;
 }
+
+.banner {
+    display: flex;
+    align-items: center;
+    background-color: #d9d0fa;
+    padding: 15px 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.mano {
+    font-size: 45px;
+    margin-right: 15px;
+}
+
+.banner h1 {
+    margin: 0;
+}
+
+.banner p {
+    margin: 5px 0 0 0;
+}
+
+.avion {
+    font-size: 45px;
+    margin-left: auto;
+}
+
+.nueva-tarea {
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.nueva-tarea h3 {
+    margin-top: 0;
+}
+
+.mas {
+    background-color: #6d3fe0;
+    color: white;
+    padding: 0 7px;
+    border-radius: 50%;
+}
+
+.nueva-tarea input {
+    width: 250px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.nueva-tarea select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+}
+
+button {
+    background-color: #6d3fe0;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
