@@ -321,14 +321,14 @@ button {
 }
 
 .anillo {
-    width: 100px;
-    height: 100px;
-    border: 12px solid #ddd;
-    border-top-color: #2f9e7e;
-    border-right-color: #2f9e7e;
+    width: 124px;
+    height: 124px;
     border-radius: 50%;
+    background:
+        radial-gradient(closest-side, white 80%, transparent 81%),
+        conic-gradient(#2f9e7e 0% 33%, #ddd 33% 100%);
     margin: 0 auto;
-    line-height: 100px;
+    line-height: 124px;
     text-align: center;
     font-size: 28px;
     font-weight: bold;
