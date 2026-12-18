@@ -53,3 +53,52 @@ body {
     margin: 0;
 }
 
+.principal {
+    flex: 1;
+    padding: 20px;
+}
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.buscador {
+    width: 300px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: #e3e1f3;
+}
+
+.campana {
+    font-size: 22px;
+    margin-right: 15px;
+}
+
+.aviso {
+    background-color: red;
+    color: white;
+    font-size: 11px;
+    padding: 1px 5px;
+    border-radius: 50%;
+}
+
+.avatar {
+    background-color: #6d3fe0;
+    color: white;
+    padding: 12px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.contenido {
+    display: flex;
+    gap: 20px;
+}
+
+.izquierda {
+    flex: 1;
+}
